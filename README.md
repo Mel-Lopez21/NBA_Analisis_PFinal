@@ -47,7 +47,7 @@ Simulamos un entorno empresarial utilizando **Azure Active Directory (Entra ID)*
 * `/sql`: Scripts DDL de creación de base de datos, tablas y claves foráneas.
 * **`/src`**: Scripts del pipeline ETL automatizado y notebooks históricos.
   * `01_extraccion_api.py`: Descarga equipos, estadísticas por partido de jugadores activos, catálogo biográfico y listado de partidos oficiales desde `nba_api`.
-  *`02_extraccion_partidos_detalle.py`: Extracción incremental con guardado por lotes de resúmenes de partidos, marcadores por cuarto (`LineScore`) y jugadores inactivos (`BoxScoreSummaryV3`).
+  * `02_extraccion_partidos_detalle.py`: Extracción incremental con guardado por lotes de resúmenes de partidos, marcadores por cuarto (`LineScore`) y jugadores inactivos (`BoxScoreSummaryV3`).
   * `03_limpieza_datos.py`: Normalización de tipos de datos, conversión de unidades métricas (altura/peso), estandarización de temporadas y cruce de claves.
   * `04_carga_sql.py`: Inserción automatizada e idempotente (evitando duplicados) en las 6 tablas relacionales de SQL Server (`Team`, `Players`, `Game_Summary`, `Line_Score`, `Inactive_Players`, `Player_Stats`).
 * `/dashboard`: Archivo de Power BI (`informe_final_NBA.pbix`) con el modelo relacional, medidas DAX y visualizaciones interactivas.
